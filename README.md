@@ -1,6 +1,6 @@
-## Your Name
+## Victor Alexander 
 
-A sentence about who and what you are. Then a sentence about what you've achieved. And then a sentence about what excites you about tech.
+Enthusiastic and versatile professional with a passion for digital marketing, graphics design, physiology, and UI/UX design. Skilled at creating impactful campaigns, engaging visuals, and intuitive user experiences. With a strong foundation in teaching and knowledge sharing, I bring creativity, adaptability, and problem-solving skills to every project. Seeking to grow in a dynamic marketing agency where I can apply my skills, creativity, and passion for innovation to deliver measurable results..
 
 ## Projects
 
